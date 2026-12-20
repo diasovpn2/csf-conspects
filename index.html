@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b5bdb">
+  <title>CyberSec — конспект</title>
+  <meta name="claude:search" content="Учебный конспект по основам кибербезопасности: лекции и модули собраны в 12 тематических блоков с кратким и полным режимом чтения. Есть шпаргалка с сутью и экзаменационными ловушками, тренировочные тесты с объяснениями и глоссарий терминов. Двуязычный (RU/EN), со светлой и тёмной темой; похож на учебник-приложение или флеш-карточки.">
+
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem('cs2.prefs') || '{}');
+        var dark = p.theme ? p.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="logo" href="#/">
+        <span class="logo-mark">◆</span><span class="logo-txt">CyberSec<span class="dim"> · конспект</span></span>
+      </a>
+      <nav class="tabs" id="tabs">
+        <a href="#/" data-tab="home">Темы</a>
+        <a href="#/cheat" data-tab="cheat">Шпаргалка</a>
+        <a href="#/tests" data-tab="tests">Тесты</a>
+        <a href="#/glossary" data-tab="glossary">Термины</a>
+      </nav>
+      <div class="search">
+        <input id="q" type="search" placeholder="Поиск…  /" autocomplete="off">
+        <div class="search-pop" id="searchPop" hidden></div>
+      </div>
+      <div class="ctrls">
+        <div class="seg" id="modeSeg" title="Объём текста">
+          <button data-mode="short">Кратко</button>
+          <button data-mode="full">Полностью</button>
+        </div>
+        <div class="seg" id="langSeg" title="Язык">
+          <button data-lang="ru">RU</button>
+          <button data-lang="en">EN</button>
+        </div>
+        <button class="icon-btn" id="themeBtn" title="Тема">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="btabs" id="btabs">
+    <a href="#/" data-tab="home"><span>📚</span>Блоки</a>
+    <a href="#/cheat" data-tab="cheat"><span>⚡</span>Шпаргалка</a>
+    <a href="#/tests" data-tab="tests"><span>✅</span>Тесты</a>
+    <a href="#/glossary" data-tab="glossary"><span>📖</span>Термины</a>
+  </nav>
+
+  <script src="data/registry.js"></script>
+  <script src="data/part1_m01_m03.js"></script>
+  <script src="data/part1_m04_m06.js"></script>
+  <script src="data/part2_m07_m10.js"></script>
+  <script src="data/part2_m11_m13.js"></script>
+  <script src="data/part3_m14_m15.js"></script>
+  <script src="data/part3_m16_m17.js"></script>
+  <script src="data/part4_m18_m19.js"></script>
+  <script src="data/part4_m20_m21.js"></script>
+  <script src="data/part5_m22_m24.js"></script>
+  <script src="data/part5_m25_m27.js"></script>
+  <script src="data/part6_lec01_lec07.js"></script>
+  <script src="data/part6_lec08_lec13.js"></script>
+  <script src="data/part7_exam_logic.js"></script>
+  <script src="data/glossary.js"></script>
+  <script src="data/tests_v1.js"></script>
+  <script src="data/tests_v2.js"></script>
+  <script src="data/tests_v3.js"></script>
+  <script src="data/tests_v4.js"></script>
+  <script src="data/tests_v5_final_pdf.js"></script>
+  <script src="data/tests_v6_real_exam.js"></script>
+  <script src="data/tests_v7_similar1.js"></script>
+  <script src="data/tests_v8_similar2.js"></script>
+  <script src="data/tests_v9_similar3.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
